@@ -16,7 +16,7 @@ public class DbConnection {
 			con = DriverManager.getConnection(
 					"jdbc:mysql://localhost:3306/hospital_management_system",
 					"root",
-					"data"
+					"YOUR_PASSWORD"
 					);
 
 		} catch(Exception e) {
