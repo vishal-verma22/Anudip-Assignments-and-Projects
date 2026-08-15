@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8FAFC;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    height: 70px;
+    background-color: #1E293B;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 35px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.page-title {
+    font-size: 18px;
+}
+
+
+/* ================= MAIN ================= */
+
+.main-container {
+    width: 90%;
+    margin: 30px auto;
+}
+
+
+/* ================= BACK BUTTON ================= */
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    text-decoration: none;
+
+    color: #334155;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    margin-bottom: 25px;
+}
+
+.back-btn i {
+    font-size: 22px;
+}
+
+
+/* ================= HEADING ================= */
+
+.heading {
+    margin-bottom: 25px;
+}
+
+.heading h1 {
+    color: #1E293B;
+    margin-bottom: 8px;
+}
+
+.heading p {
+    color: #64748B;
+}
+
+
+/* ================= TABLE ================= */
+
+.appointment-table-container {
+    background: white;
+
+    border-radius: 10px;
+
+    overflow-x: auto;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #1E293B;
+    color: white;
+
+    padding: 14px;
+
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+
+    border-bottom: 1px solid #E2E8F0;
+
+    color: #334155;
+}
+
+tr:hover {
+    background-color: #F8FAFC;
+}
+
+
+/* ================= STATUS ================= */
+
+.status {
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.pending {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+.confirmed {
+    background-color: #DCFCE7;
+    color: #166534;
+}
+
+.completed {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+}
+
+.cancelled {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+
+
+/* ================= NO APPOINTMENT ================= */
+
+.no-appointment {
+    background-color: white;
+
+    padding: 50px;
+
+    text-align: center;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.no-appointment i {
+    font-size: 45px;
+
+    color: #64748B;
+
+    margin-bottom: 15px;
+}
+
+.no-appointment h2 {
+    color: #1E293B;
+
+    margin-bottom: 10px;
+}
+
+.no-appointment p {
+    color: #64748B;
+
+    margin-bottom: 20px;
+}
+
+.no-appointment a {
+    display: inline-block;
+
+    text-decoration: none;
+
+    background-color: #1E293B;
+
+    color: white;
+
+    padding: 10px 18px;
+
+    border-radius: 6px;
+}

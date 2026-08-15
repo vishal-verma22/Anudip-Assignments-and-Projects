@@ -1,0 +1,306 @@
+@charset "UTF-8";
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    background-color: #F8FAFC;
+    font-family: Arial, sans-serif;
+    color: #1E293B;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 70px;
+    background-color: #1E293B;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 35px;
+}
+
+
+/* Left side */
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+/* Right side */
+
+.page-title {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.main-container {
+    width: 75%;
+    max-width: 900px;
+
+    margin: 35px auto;
+}
+
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.fa-solid {
+    font-size: 30px;
+    line-height: 1;
+}
+
+.back-btn:hover {
+    color: #1E293B;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.heading {
+    margin-bottom: 25px;
+}
+
+.heading h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.heading p {
+    color: #64748B;
+    font-size: 15px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.appointment-form {
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 8px;
+
+    border: 1px solid #E2E8F0;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =========================
+   FORM GROUP
+========================= */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+/* =========================
+   INPUT / SELECT / TEXTAREA
+========================= */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    width: 100%;
+
+    padding: 11px 12px;
+
+    border: 1px solid #CBD5E1;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+
+    background-color: white;
+
+    outline: none;
+}
+
+
+/* Focus */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    border-color: #64748B;
+
+}
+
+
+/* Textarea */
+
+.form-group textarea {
+
+    height: 100px;
+
+    resize: vertical;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================
+   DATE + TIME
+========================= */
+
+.form-row {
+
+    display: flex;
+
+    gap: 20px;
+}
+
+.form-row .form-group {
+
+    width: 50%;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.button-container {
+
+    text-align: right;
+
+    margin-top: 10px;
+}
+
+
+.button-container button {
+
+    background-color: #1E293B;
+
+    color: white;
+
+    border: none;
+
+    padding: 11px 22px;
+
+    border-radius: 5px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+
+.button-container button:hover {
+
+    background-color: #334155;
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+    .main-container {
+        width: 90%;
+    }
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .page-title {
+        font-size: 15px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-row .form-group {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================
+   Appointment book sucess msg
+========================= */
+
+.success-message {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #ecfdf5;
+    border: 1px solid #86efac;
+    color: #166534;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.success-message i {
+    font-size: 18px;
+}

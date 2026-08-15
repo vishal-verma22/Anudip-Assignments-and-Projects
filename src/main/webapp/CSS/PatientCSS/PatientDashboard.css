@@ -1,0 +1,348 @@
+@charset "UTF-8";* {
+	margin: 0px;
+	padding: 0px;
+}
+
+/* Body styling */
+body {
+	background-color: #F8FAFC;
+}
+
+
+/*============================================ Navbar styling============================================ */
+.navbar {
+	background: #1E293B;
+	height: 65px;
+	color: white;
+	padding-top: 15px;
+	padding-bottom: 15px;
+}
+
+/* Admin Dashboard logo styling */
+.AdminDashbaord-logo {
+	font-size: 30px;
+	padding-left: 19px;
+}
+
+/* Date and time styling */
+.datetime {
+	margin-left: 1285px;
+	font-size: 20px;
+}
+.name {
+	margin-left: 950px;
+	font-size: 20px;
+}
+
+
+/* ============================================ Sidebar styling ============================================ */
+.Sidebar {
+	background-color: #FFFFFF;
+	width: 200px;
+    height: calc(100vh - 95px);
+	overflow: hidden;
+	/* Hides the content inside the sidebar when it is closed */
+	transition: 0.3s;
+	position: fixed;
+	left: 0; /* start the sidebar from with fully left side */
+}
+
+/* Anchor tag styling */
+.Menu li a
+{
+text-decoration : none;
+font-size :19px;
+}
+
+/* Giving space between menu elements */
+.Menu li {
+	margin-top: 15px;
+}
+
+/* Positioning the logout button at the bottom */
+.logout-btn {
+	position: absolute;
+	bottom: 30px;
+}
+
+/* Adding hover effect to menu links */
+.Menu li a:hover {
+	display: block;
+	background-color: #E0E7FF;
+	color: white;
+}
+
+/* Giving space between icons and text */
+.fa-solid {
+	margin-right: 8px;
+}
+
+/* Toggle button styling */
+.toggle-btn {
+	background: none;
+	border: none;
+	color: white;
+	margin-left: 15px;
+	margin-right: 10px;
+	cursor: pointer;
+	font-size: 30px;
+}
+
+/* Hiding the sidebar when toggle button is clicked */
+.Sidebar.hide {
+	/* width: 0; OR display: none; */
+	display: none;
+}
+/*============================================ Dashboard card container styling ============================================*/
+.card-container {
+	display: flex;
+	gap: 25px;
+	justify-content: center;
+	width: fit-content;
+	margin: 25px auto;
+}
+
+/* Individual dashboard card styling */
+.card {
+	background-color: white;
+	width: 210px;
+	height: 220px;
+	border-radius: 10px;
+	padding: 20px;
+	box-sizing: border-box;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Dashboard card icon styling */
+.fa-solid {
+	font-size: 30px;
+}
+
+/* Dashboard card title styling */
+.card-title {
+	text-align: center;
+	margin-top: 5px;
+}
+
+/* Dashboard card content styling */
+.card-content {
+	text-align: center;
+	font-size: 28px;
+	font-weight: bold;
+	margin-top: 10px;
+}
+
+/*============================================ Doctor search section ============================================*/
+form {
+	display: flex;
+	justify-content: center;
+	margin-top: 20px;
+}
+
+/* select box styling */
+
+form select {
+	font-size: 15px;
+	width: 140px;
+	height: 50px;
+	border-radius: 5px;
+	border: none;
+}
+
+form option {
+	font-size: 18px;
+	text-align: center;
+}
+
+/* text box styling */
+
+form input[type="text"] {
+	font-size: 18px;
+	text-align: center;
+	border-radius: 5px;
+	height: 50px;
+	width: 300px;
+	border: none;
+}
+
+form button[type="submit"] {
+	font-size: 18px;
+	text-align: center;
+	border-radius: 5px;
+	width: 80px;
+	padding-bottom: 15px;
+	padding-top: 4px;
+	border: none;
+	cursor: pointer;
+}
+
+
+/* combining 3  box  in a single box  */
+
+.searchBox-merge {
+	background-color: white;
+	border: 1px solid #CBD5E1;
+	border-radius: 8px;
+}
+
+/* Mouse button ke upar le jaane par */
+form button[type="submit"]:hover {
+	background-color: #334155;
+	color: white;
+}
+
+/* Button press karte waqt button ko thoda chhota dikhata hai */
+form button[type="submit"]:active {
+	transform: scale(0.95);
+}
+
+
+
+/*============================================ Search Box Result styling ============================================*/
+
+.table-container {
+    width: 1100px;
+    margin: 25px auto;
+    background: white;
+    border-collapse: collapse;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    overflow: hidden;
+    
+}
+
+.table-container th {
+        background-color: #1E293B;
+    
+    color: white;
+    padding: 14px 10px;
+    font-size: 15px;
+}
+
+.table-container td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #E2E8F0;
+    font-size: 14px;
+}
+
+.table-container tr:hover {
+    background-color: #F8FAFC;
+}
+
+
+
+
+
+
+.table-container td:last-child a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 6px 10px;
+    margin: 2px;
+    border-radius: 5px;
+    font-size: 13px;
+    color: white;
+}
+
+.table-container td:last-child a:first-child {
+    background-color: #2563EB;
+}
+
+.table-container td:last-child a:nth-child(2) {
+    background-color: #F59E0B;
+}
+
+.table-container td:last-child a:last-child {
+    background-color: #DC2626;
+}
+
+.table-container td:last-child a:hover {
+    opacity: 0.85;
+}
+
+
+
+.not-found {
+    width: 500px;
+    margin: 30px auto;
+    padding: 18px 25px;
+    background-color: #FEF2F2;
+    border: 1px solid #FCA5A5;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.not-found p {
+    margin: 0;
+    color: #DC2626;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* Delete form inside Action column */
+.table-container td:last-child form {
+	display: inline;
+	margin: 0;
+}
+
+.table-container td:last-child button {
+	display: inline-block;
+	text-decoration: none;
+	padding: 6px 10px;
+	margin: 2px;
+	border-radius: 5px;
+	font-size: 13px;
+	color: white;
+	background-color: #DC2626;
+	border: none;
+	cursor: pointer;
+}
+
+.table-container td:last-child button:hover {
+	opacity: 0.85;
+}
+/* =========================================
+   Sidebar - My Appointments Form
+========================================= */
+
+.Sidebar .Menu li form {
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+.Sidebar .Menu li form button {
+    display: block;
+    
+    width: 200px;
+    box-sizing: border-box;
+    
+    background: transparent;
+    border: none;
+    
+    padding: 0;
+    margin: 0;
+    
+    text-align: left;
+    
+    font-size: 19px;
+    font-family: inherit;
+    color: #5B21B6;
+    
+    cursor: pointer;
+}
+
+/* Icon */
+.Sidebar .Menu li form button .fa-solid {
+    font-size: 22px;
+    margin-right: 8px;
+}
+
+/* Hover */
+.Sidebar .Menu li form button:hover {
+    background-color: #E0E7FF;
+    color: white;
+}

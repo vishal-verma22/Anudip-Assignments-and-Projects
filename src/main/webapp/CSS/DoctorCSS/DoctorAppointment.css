@@ -1,0 +1,572 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =================================================
+   BODY
+================================================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F8FAFC;
+    color: #1E293B;
+}
+
+
+/* =================================================
+   NAVBAR
+================================================= */
+
+.navbar {
+    height: 95px;
+    background-color: #1E293B;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 35px;
+}
+
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+
+.logo i {
+    font-size: 30px;
+}
+
+
+.doctor-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    font-size: 18px;
+    gap: 5px;
+}
+
+
+.specialization {
+    font-size: 15px;
+    color: #CBD5E1;
+}
+
+
+/* =================================================
+   SIDEBAR
+================================================= */
+
+.sidebar {
+    position: fixed;
+
+    top: 95px;
+    left: 0;
+
+    width: 263px;
+    height: calc(100vh - 95px);
+
+    background-color: #FFFFFF;
+
+    border-right: 1px solid #E2E8F0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 25px 0;
+}
+
+
+.menu {
+    list-style: none;
+}
+
+
+.menu li {
+    margin-bottom: 5px;
+}
+
+
+.menu a {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 15px 25px;
+
+    text-decoration: none;
+
+    color: #334E68;
+
+    font-size: 18px;
+
+    transition: 0.2s;
+}
+
+
+.menu a i {
+    width: 22px;
+
+    font-size: 18px;
+}
+
+
+.menu a:hover {
+    background-color: #F1F5F9;
+    color: #4338CA;
+}
+
+
+.menu a:hover i {
+    color: #4338CA;
+}
+
+
+/* =================================================
+   LOGOUT
+================================================= */
+
+.logout {
+    padding: 0 25px;
+}
+
+
+.logout a {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    text-decoration: none;
+
+    color: #DC2626;
+
+    font-size: 18px;
+
+    padding: 15px 0;
+}
+
+
+.logout a:hover {
+    color: #B91C1C;
+}
+
+
+/* =================================================
+   MAIN CONTAINER
+================================================= */
+
+.main-container {
+    margin-left: 263px;
+
+    padding: 45px;
+
+    min-height: calc(100vh - 95px);
+}
+
+
+/* =================================================
+   PAGE HEADER
+================================================= */
+
+.page-header {
+    margin-bottom: 30px;
+}
+
+
+.page-header h1 {
+    font-size: 32px;
+
+    color: #172B4D;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 8px;
+}
+
+
+.page-header h1 i {
+    color: #4338CA;
+}
+
+
+.page-header p {
+    font-size: 17px;
+
+    color: #64748B;
+}
+
+
+/* =================================================
+   APPOINTMENT CONTAINER
+================================================= */
+
+.appointment-container {
+    background-color: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+
+    overflow: hidden;
+}
+
+
+/* =================================================
+   TABLE WRAPPER
+================================================= */
+
+.table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* =================================================
+   TABLE
+================================================= */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 1050px;
+}
+
+
+thead {
+    background-color: #F1F5F9;
+}
+
+
+th {
+    text-align: left;
+
+    padding: 17px 18px;
+
+    font-size: 14px;
+
+    color: #334155;
+
+    font-weight: bold;
+
+    border-bottom: 1px solid #E2E8F0;
+
+    white-space: nowrap;
+}
+
+
+td {
+    padding: 17px 18px;
+
+    font-size: 15px;
+
+    color: #475569;
+
+    border-bottom: 1px solid #E2E8F0;
+
+    vertical-align: middle;
+}
+
+
+tbody tr {
+    transition: background-color 0.2s;
+}
+
+
+tbody tr:hover {
+    background-color: #F8FAFC;
+}
+
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =================================================
+   STATUS
+================================================= */
+
+.status {
+    display: inline-block;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    background-color: #EEF2FF;
+
+    color: #4338CA;
+}
+
+
+/* =================================================
+   ACTION BUTTONS
+================================================= */
+
+.action-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+.action-buttons form {
+    margin: 0;
+}
+
+
+.action-buttons button {
+    border: none;
+
+    border-radius: 6px;
+
+    padding: 8px 12px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    transition: 0.2s;
+}
+
+
+/* Confirm */
+
+.confirm-btn {
+    background-color: #DCFCE7;
+
+    color: #15803D;
+}
+
+
+.confirm-btn:hover {
+    background-color: #BBF7D0;
+}
+
+
+/* Complete */
+
+.complete-btn {
+    background-color: #DBEAFE;
+
+    color: #1D4ED8;
+}
+
+
+.complete-btn:hover {
+    background-color: #BFDBFE;
+}
+
+
+/* Cancel */
+
+.cancel-btn {
+    background-color: #FEE2E2;
+
+    color: #DC2626;
+}
+
+
+.cancel-btn:hover {
+    background-color: #FECACA;
+}
+
+
+/* =================================================
+   NO ACTION
+================================================= */
+
+.no-action {
+    color: #94A3B8;
+
+    font-size: 13px;
+
+    font-style: italic;
+}
+
+
+/* =================================================
+   NO APPOINTMENTS
+================================================= */
+
+.no-appointments {
+    min-height: 350px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 40px;
+}
+
+
+.no-appointments i {
+    font-size: 55px;
+
+    color: #94A3B8;
+
+    margin-bottom: 20px;
+}
+
+
+.no-appointments h2 {
+    font-size: 24px;
+
+    color: #334155;
+
+    margin-bottom: 8px;
+}
+
+
+.no-appointments p {
+    color: #64748B;
+
+    font-size: 16px;
+}
+
+
+/* =================================================
+   RESPONSIVE
+================================================= */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 220px;
+    }
+
+    .main-container {
+        margin-left: 220px;
+
+        padding: 30px;
+    }
+
+    .navbar {
+        padding: 0 25px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        width: 200px;
+    }
+
+    .main-container {
+        margin-left: 200px;
+
+        padding: 20px;
+    }
+
+    .doctor-info {
+        display: none;
+    }
+
+    .page-header h1 {
+        font-size: 26px;
+    }
+
+}
+
+
+.menu form {
+    margin: 0;
+    padding: 0;
+}
+
+
+.menu-button {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 15px 25px;
+
+    border: none;
+
+    background-color: transparent;
+
+    text-decoration: none;
+
+    color: #334E68;
+
+    font-size: 18px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition: 0.2s;
+}
+
+
+.menu-button i {
+    width: 22px;
+
+    font-size: 18px;
+}
+
+
+.menu-button:hover {
+    background-color: #F1F5F9;
+
+    color: #4338CA;
+}
+
+
+.menu-button:hover i {
+    color: #4338CA;
+}

@@ -1,0 +1,396 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    background-color: #F8FAFC;
+
+    font-family: Arial, sans-serif;
+
+    color: #1E293B;
+}
+
+
+/* =================================================
+   NAVBAR
+================================================= */
+
+.navbar {
+
+    height: 80px;
+
+    background-color: #1E293B;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 30px;
+
+}
+
+
+.logo {
+
+    font-size: 25px;
+
+    font-weight: bold;
+}
+
+
+.logo i {
+
+    margin-right: 10px;
+
+}
+
+
+.doctor-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    font-size: 17px;
+
+}
+
+
+.specialization {
+
+    font-size: 13px;
+
+    color: #CBD5E1;
+
+    margin-top: 4px;
+
+}
+
+
+
+/* =================================================
+   SIDEBAR
+================================================= */
+
+.sidebar {
+
+    position: fixed;
+
+    top: 80px;
+
+    left: 0;
+
+    width: 220px;
+
+    height: calc(100vh - 80px);
+
+    background-color: white;
+
+    border-right: 1px solid #E2E8F0;
+
+    padding-top: 20px;
+
+}
+
+
+.menu {
+
+    list-style: none;
+
+}
+
+
+.menu li {
+
+    margin-bottom: 5px;
+
+}
+
+
+.menu li a,
+.menu li form button {
+
+    width: 100%;
+
+    display: block;
+
+    padding: 13px 20px;
+
+    text-decoration: none;
+
+    color: #475569;
+
+    background: none;
+
+    border: none;
+
+    text-align: left;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+}
+
+
+.menu li a i,
+.menu li form button i {
+
+    width: 25px;
+
+    margin-right: 8px;
+
+}
+
+
+.menu li a:hover,
+.menu li form button:hover {
+
+    background-color: #E0E7FF;
+
+    color: #4338CA;
+
+}
+
+
+/* =================================================
+   LOGOUT
+================================================= */
+
+.logout {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    width: 100%;
+
+}
+
+
+.logout a {
+
+    display: block;
+
+    padding: 13px 20px;
+
+    color: #DC2626;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+}
+
+
+.logout a:hover {
+
+    background-color: #FEF2F2;
+
+}
+
+
+.logout i {
+
+    width: 25px;
+
+    margin-right: 8px;
+
+}
+
+
+
+/* =================================================
+   MAIN CONTAINER
+================================================= */
+
+.main-container {
+
+    margin-left: 220px;
+
+    padding: 35px;
+
+}
+
+
+/* =================================================
+   WELCOME
+================================================= */
+
+.welcome {
+
+    margin-bottom: 30px;
+
+}
+
+
+.welcome h1 {
+
+    font-size: 28px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.welcome p {
+
+    color: #64748B;
+
+    font-size: 16px;
+
+}
+
+
+
+/* =================================================
+   CARDS
+================================================= */
+
+.card-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 18px;
+
+}.card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 22px;
+    min-height: 150px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card-icon {
+       margin-bottom:30px;
+    display: flex;
+    align-items: center;
+}
+
+.card-icon i {
+    font-size: 28px;
+    color: #4338CA;
+}
+
+.card-content {
+    display: block;
+}
+
+.card-content h3 {
+    font-size: 16px;
+    margin: 0 0 7px 0;
+}
+
+
+
+.card-content p {
+    font-size: 18px;
+    color: #64748B;
+    text-align:center;
+}
+
+
+
+/* =================================================
+   DOCTOR PROFILE
+================================================= */
+
+.doctor-profile {
+
+    margin-top: 30px;
+
+    background-color: white;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 10px;
+
+    padding: 25px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+
+}
+
+
+.doctor-profile h2 {
+
+    font-size: 21px;
+
+    margin-bottom: 22px;
+
+}
+
+
+.doctor-profile h2 i {
+
+    margin-right: 8px;
+
+}
+
+
+.profile-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.profile-item {
+
+    padding: 15px;
+
+    background-color: #F8FAFC;
+
+    border-radius: 7px;
+
+}
+
+
+.profile-item span {
+
+    display: block;
+
+    font-size: 13px;
+
+    color: #64748B;
+
+    margin-bottom: 6px;
+
+}
+
+
+.profile-item strong {
+
+    font-size: 15px;
+
+    color: #1E293B;
+
+}
